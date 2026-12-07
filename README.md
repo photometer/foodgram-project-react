@@ -4,16 +4,6 @@
 
 ---
 
-<details>
-  <summary> Admin access </summary>
-
-```
-username: photometer
-password: admin
-```
-
-</details>
-
 ## Technologies
 
 - Python;
